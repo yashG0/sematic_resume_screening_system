@@ -1,6 +1,9 @@
+from dotenv import load_dotenv
 from pymongo import AsyncMongoClient
 
 from src.core.config import setting
+
+load_dotenv()
 
 client = AsyncMongoClient(setting.mongodb_uri)
 database = client.get_database(setting.database_name)

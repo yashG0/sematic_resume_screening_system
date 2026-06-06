@@ -1,13 +1,12 @@
 from contextlib import asynccontextmanager
 
-from dotenv import load_dotenv
+
+
 from fastapi import FastAPI
 
 from src.routes.ranking import ranking_routes
 from src.routes.resumes import resume_routes
 from src.services.embedding_service import embedding_service
-
-load_dotenv()
 
 
 @asynccontextmanager

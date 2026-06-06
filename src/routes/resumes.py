@@ -1,3 +1,4 @@
+from src.schemas.resume import CandidateDetail, CandidateOut
 from uuid import uuid4
 
 from aiofiles import open as async_open
@@ -43,6 +44,11 @@ async def upload_resume(resume_file: UploadFile) -> str:
     return candidate_id
 
 
-@resume_routes.get("", response_model=list[Candidate])
-async def get_resumes():
+@resume_routes.get("", response_model=list[CandidateOut])
+async def get_all_resumes():
     return await resume_repository.list_all()
+
+
+@resume_routes.get("{resume_id}", response_model=CandidateDetail)
+async def get_resume(resume_id: str):
+    return await resume_repository.get(resume_id)

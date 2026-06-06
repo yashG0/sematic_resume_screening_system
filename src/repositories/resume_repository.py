@@ -27,6 +27,6 @@ class ResumeRepository:
         candidate_id: str,
     ):
         return await candidates_collection.delete_one({"_id": ObjectId(candidate_id)})
-
+    
 
 resume_repository = ResumeRepository()

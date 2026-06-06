@@ -54,7 +54,7 @@ async def get_all_resumes() -> list[CandidateOut]:
 
 
 @resume_routes.get(
-    "/{resume_id}", response_model=CandidateDetail, status_code=status.HTTP_200_OK
+    "/{candidate_id}", response_model=CandidateDetail, status_code=status.HTTP_200_OK
 )
 async def get_resume_by_id(resume_id: str) -> CandidateDetail:
     resume = await resume_repository.get(resume_id)

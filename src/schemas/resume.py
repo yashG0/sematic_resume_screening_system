@@ -1,7 +1,5 @@
 from typing import TypedDict
 
-from bson import ObjectId
-
 
 class CandidateOut(TypedDict):
     candidate_id: str
@@ -10,7 +8,7 @@ class CandidateOut(TypedDict):
 
 
 class CandidateDetail(TypedDict):
-    id: str
+    candidate_id: str
     email: str | None
     phone: str | None
-    resume_text: str
+    resume_text: str | None

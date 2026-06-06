@@ -1,9 +1,7 @@
 from os import getenv
 
-from dotenv import load_dotenv
 from sentence_transformers import SentenceTransformer
 
-load_dotenv()
 LLM_MODEL: str | None = getenv("EMBEDDING_MODEL")
 
 if LLM_MODEL is None:

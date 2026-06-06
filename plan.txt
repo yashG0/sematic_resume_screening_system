@@ -1,0 +1,9 @@
+1. config.py
+2. database.py
+3. embedding_service.py
+4. pdf_parser.py
+5. metadata_extraction_service.py
+6. resume_repository.py
+7. upload endpoint
+8. ranking service
+9. ranking endpoint
